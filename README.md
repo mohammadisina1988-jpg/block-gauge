@@ -59,6 +59,8 @@ npm ci
 npm run verify
 ```
 
+The repository's hosted replay runs the same read-only check when a local network cannot reach both Gnosis RPC providers. [Replay StudioNet proof](https://github.com/mohammadisina1988-jpg/block-gauge/actions/workflows/proof-replay.yml)
+
 ## Checks
 
 ```sh
