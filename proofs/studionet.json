@@ -1,0 +1,163 @@
+{
+  "network": "studionet",
+  "revision": "0515550619c760f5b60323b0e4530a074313a64d",
+  "source_sha256": "a3f2745fd4027650bce691c0935808e2d439031cc66019e255d6e2fee144a797",
+  "providers": [
+    "https://rpc.gnosis.gateway.fm",
+    "https://gnosis.drpc.org"
+  ],
+  "transactions": [
+    {
+      "label": "deploy",
+      "sender": "0xCFE8B15AA2cBff507055EFaE371C561A081F86Bb",
+      "evm_hash": "0x5d85375521946de5842ea976290d70352856040c066cbad7aaa2532211c32bb1",
+      "hash": "0x5d85375521946de5842ea976290d70352856040c066cbad7aaa2532211c32bb1",
+      "status": "FINALIZED",
+      "execution": "SUCCESS",
+      "agree": 4,
+      "votes": 5
+    },
+    {
+      "label": "open",
+      "sender": "0xCFE8B15AA2cBff507055EFaE371C561A081F86Bb",
+      "evm_hash": "0x68f160bb3cc13b5aedb8c3d97ae8f2f4264eb9854d46f5c458ea63c19fc078f2",
+      "hash": "0x68f160bb3cc13b5aedb8c3d97ae8f2f4264eb9854d46f5c458ea63c19fc078f2",
+      "status": "FINALIZED",
+      "execution": "SUCCESS",
+      "agree": 4,
+      "votes": 5,
+      "result": "49582389:1796222486:1796222561"
+    },
+    {
+      "label": "commit-1",
+      "sender": "0x6D51dC87f8D76295F9f8F3F75Ace37a1175601D9",
+      "evm_hash": "0x1a7c2bb4915b7bc853d6f9c3998c54106744e2f23a01aae1fa0a97e1b866bda5",
+      "hash": "0x1a7c2bb4915b7bc853d6f9c3998c54106744e2f23a01aae1fa0a97e1b866bda5",
+      "status": "FINALIZED",
+      "execution": "SUCCESS",
+      "agree": 3,
+      "votes": 5,
+      "result": {
+        "commitment": "398ad6c67ef556cb9efd98b87bb355e27da696a7747ec993132c0e69998a4786",
+        "committed_at": 1796222418,
+        "prediction_bps": null,
+        "revealed_at": null
+      }
+    },
+    {
+      "label": "commit-2",
+      "sender": "0x45EAb059A1AdBE09c5BFeE4e9EFAD022CDAD6663",
+      "evm_hash": "0x515909de7272297349648a4efe26fd332baaf8265868baaa3da7a30ddd61af5b",
+      "hash": "0x515909de7272297349648a4efe26fd332baaf8265868baaa3da7a30ddd61af5b",
+      "status": "FINALIZED",
+      "execution": "SUCCESS",
+      "agree": 3,
+      "votes": 5,
+      "result": {
+        "commitment": "aa90aecf0e7db1d1f493e918d24960d2e892459a2a8a65de303fa7fb23aafc8b",
+        "committed_at": 1796222418,
+        "prediction_bps": null,
+        "revealed_at": null
+      }
+    },
+    {
+      "label": "reveal-1",
+      "sender": "0x6D51dC87f8D76295F9f8F3F75Ace37a1175601D9",
+      "evm_hash": "0xb7b4dfe363c49dccbc8c9db7cf4a766a263acd2b174ee6388252ec086c707151",
+      "hash": "0xb7b4dfe363c49dccbc8c9db7cf4a766a263acd2b174ee6388252ec086c707151",
+      "status": "FINALIZED",
+      "execution": "SUCCESS",
+      "agree": 3,
+      "votes": 5,
+      "result": {
+        "commitment": "398ad6c67ef556cb9efd98b87bb355e27da696a7747ec993132c0e69998a4786",
+        "committed_at": 1796222418,
+        "prediction_bps": 3200,
+        "revealed_at": 1796222489
+      }
+    },
+    {
+      "label": "reveal-2",
+      "sender": "0x45EAb059A1AdBE09c5BFeE4e9EFAD022CDAD6663",
+      "evm_hash": "0x0742c6573bf4b762724c2502139da2a405f71ddb9a10a01a086454b0a5dd3685",
+      "hash": "0x0742c6573bf4b762724c2502139da2a405f71ddb9a10a01a086454b0a5dd3685",
+      "status": "FINALIZED",
+      "execution": "SUCCESS",
+      "agree": 4,
+      "votes": 5,
+      "result": {
+        "commitment": "aa90aecf0e7db1d1f493e918d24960d2e892459a2a8a65de303fa7fb23aafc8b",
+        "committed_at": 1796222418,
+        "prediction_bps": 6800,
+        "revealed_at": 1796222489
+      }
+    },
+    {
+      "label": "resolve",
+      "sender": "0xCFE8B15AA2cBff507055EFaE371C561A081F86Bb",
+      "evm_hash": "0xdb4dae79d5815e9e88815f54d369a4380ed9c162b3c919a3348ae490a73f15b1",
+      "hash": "0xdb4dae79d5815e9e88815f54d369a4380ed9c162b3c919a3348ae490a73f15b1",
+      "status": "FINALIZED",
+      "execution": "SUCCESS",
+      "agree": 3,
+      "votes": 5,
+      "result": {
+        "block": {
+          "gas_limit": 17033200,
+          "gas_used": 7730274,
+          "hash": "0x6f13caa248e6eabce22217c5ac7034724be5c6fe490bd464d88f32ad980fe257",
+          "height": 49582389,
+          "timestamp": 1796222630,
+          "utilization_bps": 4538
+        },
+        "status": "scored"
+      }
+    }
+  ],
+  "contract": "0xA0d74d2960Ae902f7E822cB39e3fA70753dd12D3",
+  "round": {
+    "key": "49582389:1796222486:1796222561",
+    "height": 49582389,
+    "commitUntil": 1796222486,
+    "revealUntil": 1796222561
+  },
+  "participants": [
+    {
+      "address": "0x6D51dC87f8D76295F9f8F3F75Ace37a1175601D9",
+      "prediction": 3200,
+      "salt": "b5784f36161ada3c9e6a8cd2c6ba6f427d89a75a2c646724ea8ed2722061158a"
+    },
+    {
+      "address": "0x45EAb059A1AdBE09c5BFeE4e9EFAD022CDAD6663",
+      "prediction": 6800,
+      "salt": "5cdedb445363e48880c24cfa041d3633d8249ffcf05b869e1ea8c8d6b6ae7e56"
+    }
+  ],
+  "verified_outcome": {
+    "block": {
+      "gas_limit": 17033200,
+      "gas_used": 7730274,
+      "hash": "0x6f13caa248e6eabce22217c5ac7034724be5c6fe490bd464d88f32ad980fe257",
+      "height": 49582389,
+      "timestamp": 1796222630,
+      "utilization_bps": 4538
+    },
+    "status": "scored"
+  },
+  "standings": [
+    {
+      "commitment": "398ad6c67ef556cb9efd98b87bb355e27da696a7747ec993132c0e69998a4786",
+      "committed_at": 1796222418,
+      "prediction_bps": 3200,
+      "revealed_at": 1796222489,
+      "score": 98209756
+    },
+    {
+      "commitment": "aa90aecf0e7db1d1f493e918d24960d2e892459a2a8a65de303fa7fb23aafc8b",
+      "committed_at": 1796222418,
+      "prediction_bps": 6800,
+      "revealed_at": 1796222489,
+      "score": 94883356
+    }
+  ]
+}
