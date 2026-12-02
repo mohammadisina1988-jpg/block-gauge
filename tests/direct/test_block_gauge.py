@@ -45,7 +45,9 @@ def response(*, timestamp=REVEAL_END + 20, final=TARGET + 12, used=45, limit=100
 def provide(vm, first, second=None):
     vm.clear_mocks()
     for url, rows in zip(URLS, [first, second if second is not None else first], strict=True):
-        vm.mock_web(re.escape(url), {"method": "POST", "response": {"status": 200, "body": json.dumps(rows).encode()}})
+        vm.mock_web(re.escape(url), {"method": "POST", "response": {
+            "status": 200, "headers": {"content-type": "application/json"}, "body": json.dumps(rows).encode(),
+        }})
 
 
 def test_phase_boundaries_and_wallet_bound_reveal(contest, direct_vm, direct_alice, direct_bob):
